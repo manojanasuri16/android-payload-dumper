@@ -65,6 +65,9 @@ jobs:
     runs-on: ubuntu-latest
     # Requires PyPI trusted publisher to be configured for this repo/workflow.
     # See README "Publishing" section for one-time setup.
+    environment:
+      name: pypi
+      url: https://pypi.org/p/android-payload-dumper
     permissions:
       id-token: write
     steps:
