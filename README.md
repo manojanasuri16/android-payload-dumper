@@ -30,8 +30,8 @@ This puts `payload-dumper` on your PATH so you can run it from anywhere without 
 <summary>Install from this repo (for development)</summary>
 
 ```bash
-git clone https://github.com/manojanasuri16/payload_dumper.git
-cd payload_dumper
+git clone https://github.com/manojanasuri16/android-payload-dumper.git
+cd android-payload-dumper
 uv sync
 ```
 
@@ -40,8 +40,8 @@ Then run via `uv run payload-dumper …` (shown in examples below).
 Pip alternative:
 
 ```bash
-git clone https://github.com/manojanasuri16/payload_dumper.git
-cd payload_dumper
+git clone https://github.com/manojanasuri16/android-payload-dumper.git
+cd android-payload-dumper
 pip install -e .
 ```
 </details>
@@ -50,7 +50,7 @@ pip install -e .
 <summary>Install straight from GitHub with pipx</summary>
 
 ```bash
-pipx install git+https://github.com/manojanasuri16/payload_dumper.git
+pipx install git+https://github.com/manojanasuri16/android-payload-dumper.git
 ```
 
 Useful if you want the latest `main` without waiting for a PyPI release.

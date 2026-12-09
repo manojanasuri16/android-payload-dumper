@@ -1,6 +1,6 @@
 [project]
 name = "android-payload-dumper"
-version = "2.3.1"
+version = "2.3.2"
 description = "Extract partition images from Android OTA payload.bin files — locally, from a URL, or straight from an OTA .zip"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -23,10 +23,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/manojanasuri16/payload_dumper"
-Repository = "https://github.com/manojanasuri16/payload_dumper"
-Issues = "https://github.com/manojanasuri16/payload_dumper/issues"
-Changelog = "https://github.com/manojanasuri16/payload_dumper/releases"
+Homepage = "https://github.com/manojanasuri16/android-payload-dumper"
+Repository = "https://github.com/manojanasuri16/android-payload-dumper"
+Issues = "https://github.com/manojanasuri16/android-payload-dumper/issues"
+Changelog = "https://github.com/manojanasuri16/android-payload-dumper/releases"
 
 [project.scripts]
 payload-dumper = "payload_dumper.cli:main"
