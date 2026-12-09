@@ -31,7 +31,7 @@ This puts `payload-dumper` on your PATH so you can run it from anywhere without 
 
 ```bash
 git clone https://github.com/manojanasuri16/android-payload-dumper.git
-cd payload_dumper
+cd android-payload-dumper
 uv sync
 ```
 
@@ -41,7 +41,7 @@ Pip alternative:
 
 ```bash
 git clone https://github.com/manojanasuri16/android-payload-dumper.git
-cd payload_dumper
+cd android-payload-dumper
 pip install -e .
 ```
 </details>
